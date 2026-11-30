@@ -14,7 +14,7 @@ TASKS_DATA = [
         "name": "Подписаться на основной канал",
         "type": "subscribe",
         "reward": 100,
-        "target": "@[ЗАМЕНИ_НА_СВОЙ_ОСНОВНОЙ_КАНАЛ]"
+        "target": "@[https://t.me/FrangerExe]"
     },
     {
         "name": "Подписаться на канал-партнер 1",
