@@ -10,16 +10,66 @@ from routers import users, tasks, games
 
 # Данные для инициализации заданий
 TASKS_DATA = [
-    {"name": "Подписаться на основной канал", "type": "subscribe", "reward": 100, "target": "@your_main_channel"},
-    {"name": "Подписаться на канал-партнер 1", "type": "subscribe", "reward": 50, "target": "@partner_channel_1"},
-    {"name": "Подписаться на канал-партнер 2", "type": "subscribe", "reward": 50, "target": "@partner_channel_2"},
-    {"name": "Зайти в бот-партнер 1", "type": "join_bot", "reward": 100, "target": "@partner_bot_1"},
-    {"name": "Зайти в бот-партнер 2", "type": "join_bot", "reward": 100, "target": "@partner_bot_2"},
-    {"name": "Пригласить 1 друга", "type": "invite", "reward": 100, "target": "1"},
-    {"name": "Пригласить 3 друзей", "type": "invite", "reward": 150, "target": "3"},
-    {"name": "Сделать первую ставку", "type": "first_bet", "reward": 100, "target": None},
-    {"name": "Пополнить баланс на 10+ звезд", "type": "deposit", "reward": 150, "target": "10"},
-    {"name": "Зайти в бота 3 дня подряд", "type": "daily", "reward": 100, "target": "3"},
+    {
+        "name": "Подписаться на основной канал",
+        "type": "subscribe",
+        "reward": 100,
+        "target": "@[ЗАМЕНИ_НА_СВОЙ_ОСНОВНОЙ_КАНАЛ]"
+    },
+    {
+        "name": "Подписаться на канал-партнер 1",
+        "type": "subscribe",
+        "reward": 50,
+        "target": "@[ЗАМЕНИ_НА_ПАРТНЕР_1]"
+    },
+    {
+        "name": "Подписаться на канал-партнер 2",
+        "type": "subscribe",
+        "reward": 50,
+        "target": "@[ЗАМЕНИ_НА_ПАРТНЕР_2]"
+    },
+    {
+        "name": "Зайти в бот-партнер 1 (Farming Simulator)",
+        "type": "join_bot",
+        "reward": 100,
+        "target": "@[ЗАМЕНИ_НА_FARMING_BOT]"
+    },
+    {
+        "name": "Зайти в бот-партнер 2 (Номерной знак)",
+        "type": "join_bot",
+        "reward": 100,
+        "target": "@[ЗАМЕНИ_НА_PLATE_BOT]"
+    },
+    {
+        "name": "Пригласить 1 друга",
+        "type": "invite",
+        "reward": 100,
+        "target": "1"
+    },
+    {
+        "name": "Пригласить 3 друзей",
+        "type": "invite",
+        "reward": 150,
+        "target": "3"
+    },
+    {
+        "name": "Сделать первую ставку",
+        "type": "first_bet",
+        "reward": 100,
+        "target": None
+    },
+    {
+        "name": "Пополнить баланс на 10+ звезд",
+        "type": "deposit",
+        "reward": 150,
+        "target": "10"
+    },
+    {
+        "name": "Зайти в бота 3 дня подряд",
+        "type": "daily",
+        "reward": 100,
+        "target": "3"
+    }
 ]
 
 
