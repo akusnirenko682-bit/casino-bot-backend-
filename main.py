@@ -11,31 +11,31 @@ from routers import users, tasks, games
 # Данные для инициализации заданий
 TASKS_DATA = [
     {
-        "name": "Подписаться на основной канал",
+        "name": "Подписаться на канал автора",
         "type": "subscribe",
         "reward": 100,
         "target": "@[https://t.me/FrangerExe]"
     },
     {
-        "name": "Подписаться на канал-партнер 1",
+        "name": "Подписаться на канал",
         "type": "subscribe",
         "reward": 50,
         "target": "@[ЗАМЕНИ_НА_ПАРТНЕР_1]"
     },
     {
-        "name": "Подписаться на канал-партнер 2",
+        "name": "Подписаться на канал",
         "type": "subscribe",
         "reward": 50,
-        "target": "@[ЗАМЕНИ_НА_ПАРТНЕР_2]"
+        "target": "@[https://t.me/modsFs20fs]"
     },
     {
-        "name": "Зайти в бот-партнер 1 (Farming Simulator)",
+        "name": "Зайти в бот",
         "type": "join_bot",
         "reward": 100,
         "target": "@[@Fs_mod_finder_bot]"
     },
     {
-        "name": "Зайти в бот-партнер 2 (Номерной знак)",
+        "name": "Зайти в бот",
         "type": "join_bot",
         "reward": 100,
         "target": "@[@Nomder67_bot]"
