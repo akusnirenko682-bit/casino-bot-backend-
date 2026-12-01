@@ -19,9 +19,9 @@ class Task(Base):
     
     id = Column(Integer, primary_key=True, index=True)
     name = Column(String(255), nullable=False)
-    type = Column(String(50), nullable=False)  # subscribe, join_bot, invite, etc.
+    type = Column(String(50), nullable=False)
     reward = Column(BigInteger, nullable=False)
-    target = Column(String(255))  # @channel or @bot
+    target = Column(String(255))
     is_active = Column(Boolean, default=True)
 
 class UserTask(Base):
@@ -37,17 +37,17 @@ class Transaction(Base):
     
     id = Column(Integer, primary_key=True, index=True)
     user_id = Column(Integer, ForeignKey("users.id"), nullable=False)
-    type = Column(String(50), nullable=False)  # deposit, withdraw, bet, win, bonus, task
+    type = Column(String(50), nullable=False)
     amount = Column(BigInteger, nullable=False)
     balance_after = Column(BigInteger, nullable=False)
-    metadata = Column(JSON)
+    meta = Column("meta", JSON)  # ← переименовано с metadata
     created_at = Column(DateTime, server_default=func.now())
 
 class GameRound(Base):
     __tablename__ = "game_rounds"
     
     id = Column(Integer, primary_key=True, index=True)
-    game_type = Column(String(50), nullable=False)  # dice, crash, mines
+    game_type = Column(String(50), nullable=False)
     server_seed_hash = Column(String(64), nullable=False)
     result = Column(JSON)
     created_at = Column(DateTime, server_default=func.now())
@@ -73,5 +73,5 @@ class Withdrawal(Base):
     user_id = Column(Integer, ForeignKey("users.id"), nullable=False)
     stars_amount = Column(BigInteger, nullable=False)
     coins_amount = Column(BigInteger, nullable=False)
-    status = Column(String(50), default="pending")  # pending, completed, rejected
+    status = Column(String(50), default="pending")
     created_at = Column(DateTime, server_default=func.now())
