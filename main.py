@@ -32,13 +32,13 @@ TASKS_DATA = [
         "name": "Зайти в бот-партнер 1 (Farming Simulator)",
         "type": "join_bot",
         "reward": 100,
-        "target": "@[ЗАМЕНИ_НА_FARMING_BOT]"
+        "target": "@[@Fs_mod_finder_bot]"
     },
     {
         "name": "Зайти в бот-партнер 2 (Номерной знак)",
         "type": "join_bot",
         "reward": 100,
-        "target": "@[ЗАМЕНИ_НА_PLATE_BOT]"
+        "target": "@[@Nomder67_bot]"
     },
     {
         "name": "Пригласить 1 друга",
